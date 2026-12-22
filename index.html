@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Last Stop: City Bus Driver</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Bus driving game"></canvas>
+
+<div id="hud" hidden>
+  <div class="sign">
+    <div class="sign-row"><span id="route">Next stop</span><span id="dist"></span></div>
+    <div id="stopname"></div>
+    <div class="track"><i id="prog"></i></div>
+  </div>
+  <div class="stats left">
+    <div><b id="cash">$0</b><span>fares</span></div>
+    <div><b id="riders">0/20</b><span>riders</span></div>
+  </div>
+  <div class="stats right">
+    <div><b id="clock">0</b><span>seconds</span></div>
+    <div><b id="cond">100%</b><span>bus</span></div>
+  </div>
+  <div id="speed"><b>0</b> km/h</div>
+  <div id="toast" role="status"></div>
+</div>
+
+<div id="touch" hidden>
+  <div><button data-k="left" aria-label="Steer left">◀</button><button data-k="right" aria-label="Steer right">▶</button></div>
+  <div><button data-k="down" aria-label="Brake">Brake</button><button data-k="up" aria-label="Gas">Gas</button></div>
+</div>
+
+<div id="menu">
+  <div class="card">
+    <h1 id="title">Last Stop</h1>
+    <p id="blurb">You drive the number 12 bus. Pull into the yellow bays, pick up your riders, and get them there before the clock runs out.</p>
+    <dl id="keys">
+      <dt>↑ or W</dt><dd>Gas</dd>
+      <dt>↓, S or Space</dt><dd>Brake</dd>
+      <dt>← → or A D</dt><dd>Steer</dd>
+      <dt>P / M</dt><dd>Pause / mute</dd>
+    </dl>
+    <button id="go">Start driving</button>
+    <p id="best"></p>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>
